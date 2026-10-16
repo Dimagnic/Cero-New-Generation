@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { A } from '../router'
 import ContactForm from '../components/ContactForm'
 import * as c from '../content'
+import { projects, shotLayers } from '../projects'
 import Emblem from '../components/Emblem'
 
 const num = (i: number) => String(i + 1).padStart(2, '0')
@@ -134,13 +135,13 @@ export default function Home() {
         <h2>Así podría verse la página de tu negocio.</h2>
         <p className="lead" style={{ marginInline: 'auto' }}>Estos son sitios reales diseñados por Cero+. Tu página se adapta a tu giro, colores y estilo de negocio.</p>
         <div className="grid g3" style={{ textAlign: 'left' }}>
-          {c.examples.map((e) => (
-            <div key={e.t} className="demo">
-              <div className="shot" style={{ backgroundImage: `linear-gradient(180deg,transparent 35%,#07111Fcc),url(${e.img}),${e.bg}` }}>
-                <span className="chip">{e.k}</span><h3>{e.t}</h3>
+          {projects.map((p) => (
+            <a key={p.slug} className="demo" href={p.url} {...ext} aria-label={`Ver ${p.t}`}>
+              <div className="shot" style={{ backgroundImage: `linear-gradient(180deg,transparent 45%,#07111Fe6),${shotLayers(p)}` }}>
+                <span className="chip">{p.k}</span><h3>{p.t}</h3>
               </div>
-              <p>{e.d}{e.url && <a className="ext" href={e.url} {...ext} aria-label={`Ver ${e.t}`}>↗</a>}</p>
-            </div>
+              <p>{p.d} <span className="go">Ver sitio ↗</span></p>
+            </a>
           ))}
         </div>
       </div></section>

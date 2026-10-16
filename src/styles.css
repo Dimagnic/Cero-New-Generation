@@ -238,3 +238,9 @@ footer .ft .note{margin-top:16px;line-height:1.5}
   #precios .g5 .card p{align-self:start}
   #precios .g5 .card .btn{align-self:stretch}
 }
+/* proyectos-v2 */
+a.demo{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.demo:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0003}
+.demo .shot{background-size:cover;background-position:top center;background-repeat:no-repeat}
+.demo p{padding-right:16px}
+.demo .go{display:inline-block;margin-left:4px;color:var(--red);font-weight:700;white-space:nowrap}
