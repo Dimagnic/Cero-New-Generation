@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { A } from '../router'
 import ContactForm from '../components/ContactForm'
 import * as c from '../content'
-import { projects, shotLayers } from '../projects'
+import { projects } from '../projects'
+import ProjectCard from '../components/ProjectCard'
 import Emblem from '../components/Emblem'
 
 const num = (i: number) => String(i + 1).padStart(2, '0')
@@ -135,14 +136,7 @@ export default function Home() {
         <h2>Así podría verse la página de tu negocio.</h2>
         <p className="lead" style={{ marginInline: 'auto' }}>Estos son sitios reales diseñados por Cero+. Tu página se adapta a tu giro, colores y estilo de negocio.</p>
         <div className="grid g3" style={{ textAlign: 'left' }}>
-          {projects.map((p) => (
-            <a key={p.slug} className="demo" href={p.url} {...ext} aria-label={`Ver ${p.t}`}>
-              <div className="shot" style={{ backgroundImage: `linear-gradient(180deg,transparent 45%,#07111Fe6),${shotLayers(p)}` }}>
-                <span className="chip">{p.k}</span><h3>{p.t}</h3>
-              </div>
-              <p>{p.d} <span className="go">Ver sitio ↗</span></p>
-            </a>
-          ))}
+          {projects.map((p) => <ProjectCard key={p.slug} p={p} />)}
         </div>
       </div></section>
 
