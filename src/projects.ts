@@ -5,7 +5,13 @@ export type Project = { slug: string; t: string; k: string; d: string; url: stri
 const img = (s: string) => `/media/proyectos/${s}.webp`
 
 export const projects: Project[] = [
-  { slug: 'cleofas', t: 'Cleofas Game Center', k: 'Gaming · Reservas', url: 'https://cleofas-game-center.vercel.app/', img: img('cleofas'),
+  { slug: 'antojo', t: 'Antojo', k: 'SaaS · Carta digital QR', url: 'https://antojo-indol.vercel.app/',
+    d: 'Plataforma de cartas digitales con QR para restaurantes en México: más pedidos por WhatsApp, más reseñas en Google y planes de membresía en pesos mexicanos.', bg: '#c8102e' },
+  { slug: 'tourbarushh', t: 'Tour Barushh', k: 'Turismo · Sitio bilingüe', url: 'https://www.tour-barushh.com/',
+    d: 'Sitio bilingüe (español/inglés) de guías de turismo en Puebla: tours culturales, pueblos mágicos y viajes para grupos, con galería, testimonios y reservas por WhatsApp.', bg: '#0f1f2e' },
+  { slug: 'jarochitas', t: 'Las Jarochitas', k: 'E-commerce · ERP · POS', url: 'https://las-jarochitas.vercel.app/',
+    d: 'Tienda en línea de souvenirs y artesanías veracruzanas en Coatzacoalcos, con catálogo, pagos en línea, punto de venta, CRM, ERP y panel de control para la dueña.', bg: '#13284f' },
+  { slug: 'cleofas', t: 'Cleofas Game Center', k: 'Gaming · Reservas', url: 'https://www.cleofascg.com/', img: img('cleofas'),
     d: 'Renta de estaciones gaming en el Centro Histórico de Puebla: 5 PC con RTX y 6 consolas Xbox. Muestra en vivo qué equipo está libre y permite reservar desde el celular.', bg: '#03050A' },
   { slug: 'suitpos', t: 'Suit POS México', k: 'Sistema POS', url: 'https://suit-pos-mexico.vercel.app/', img: img('suitpos'),
     d: 'Sistema de punto de venta multi-giro para administrar las ventas de tu negocio, con acceso seguro mediante cuenta de Google.', bg: '#14130f' },
