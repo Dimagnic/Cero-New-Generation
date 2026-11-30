@@ -31,7 +31,7 @@ export const projects: Project[] = [
     d: 'Conversor de documentos con IA: sube un PDF, elige el idioma entre 8 disponibles y recibe el documento corregido en Word y PDF en segundos.', bg: '#1a2160' },
 ]
 
-export const thumb = (u: string) => `https://image.thum.io/get/width/1000/crop/470/noanimate/${u}`
-export const mshots = (u: string) => `https://s0.wp.com/mshots/v1/${encodeURIComponent(u)}?w=1000&h=470`
+export const thumb = (u: string) => `https://image.thum.io/get/width/1200/crop/600/viewportWidth/1280/wait/6/noanimate/${u}`
+export const mshots = (u: string) => `https://s0.wp.com/mshots/v1/${encodeURIComponent(u)}?w=1280&h=600`
 // Compatibilidad con la versión anterior del parche
 export const shotLayers = (p: Project) => [`url(${p.img ?? ''})`, `url(${thumb(p.url)})`, p.bg].join(',')
