@@ -120,14 +120,14 @@ export default function Home() {
                 <div className="price"><sup>$</sup><b>{p.price}</b> <small>MXN</small></div>
                 <p>{p.text}</p>
                 <small style={{ color: 'var(--mut)' }}>{p.time}</small>
-                <A className={`btn ${p.hot ? 'b1' : 'b2'}`} href="#contacto">{p.cta}</A>
+                <A className={`btn ${p.hot ? 'b1' : 'b2'}`} href={`/cotizador?tipo=${p.id}`}>{p.cta}</A>
               </div>
             ))}
           </div>
           <p className="note" style={{ maxWidth: 640, marginInline: 'auto' }}>
             Los precios están en pesos mexicanos, más IVA, y pueden cambiar sin previo aviso. El precio final depende del alcance y las funciones requeridas. Dominio y hosting se cotizan por separado.
           </p>
-          <div className="row" style={{ justifyContent: 'center' }}><A className="btn b2" href="#contacto">No sé cuál necesito</A></div>
+          <div className="row" style={{ justifyContent: 'center' }}><A className="btn b1" href="/cotizador">Abrir el cotizador</A><A className="btn b2" href="#contacto">No sé cuál necesito</A></div>
         </div>
       </section>
 

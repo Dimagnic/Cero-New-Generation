@@ -6,10 +6,12 @@ import Floating from './components/Floating'
 import Home from './pages/Home'
 import Otros from './pages/Otros'
 import Legal from './pages/Legal'
+import Cotizador from './pages/Cotizador'
 
 const TITLES: Record<string, string> = {
   '/': 'Cero+ | Páginas web profesionales para negocios',
   '/otros-servicios': 'Imágenes y video con IA | Cero+',
+  '/cotizador': 'Cotizador de páginas web | Cero+',
   '/aviso-de-privacidad': 'Aviso de privacidad | Cero+',
   '/terminos-y-condiciones': 'Términos y condiciones | Cero+',
 }
@@ -29,11 +31,12 @@ export default function App() {
       <Header path={path} />
       <main>
         {path === '/otros-servicios' ? <Otros />
+          : path === '/cotizador' ? <Cotizador />
           : path === '/aviso-de-privacidad' ? <Legal kind="privacy" />
           : path === '/terminos-y-condiciones' ? <Legal kind="terms" />
           : <Home />}
       </main>
-      {!legal && <FinalCta />}
+      {!legal && path !== '/cotizador' && <FinalCta />}
       <Footer />
       <Floating />
     </>

@@ -45,17 +45,17 @@ export const solutions = [
 ]
 
 export const plans = [
-  { tag: 'Para empezar', name: 'Landing page', price: '3,990', time: 'Aprox. 7 días hábiles', cta: 'Cotizar landing page',
+  { tag: 'Para empezar', id: 'landing', name: 'Landing page', price: '3,990', time: 'Aprox. 7 días hábiles', cta: 'Cotizar landing page',
     text: 'Para presentar un negocio, servicio, producto, campaña o promoción en una sola página.' },
-  { tag: 'Carta con QR', name: 'Menú digital', price: '4,990', time: 'Aprox. 7 a 10 días hábiles', cta: 'Cotizar menú digital',
+  { tag: 'Carta con QR', id: 'menu', name: 'Menú digital', price: '4,990', time: 'Aprox. 7 a 10 días hábiles', cta: 'Cotizar menú digital',
     text: 'Para restaurantes, cafeterías, bares y negocios de alimentos que necesitan mostrar su menú desde el celular con enlace o código QR.' },
-  { hot: true, tag: 'Más completo', name: 'Sitio web empresarial', price: '6,490', time: 'Tiempo estimado según alcance', cta: 'Cotizar sitio empresarial',
+  { hot: true, tag: 'Más completo', id: 'empresarial', name: 'Sitio web empresarial', price: '6,490', time: 'Tiempo estimado según alcance', cta: 'Cotizar sitio empresarial',
     text: 'Para empresas que necesitan presentar con mayor amplitud servicios, historia, experiencia, instalaciones, galería y contacto.' },
-  { tag: 'Citas y pedidos', name: 'Catálogos, citas y reservaciones', price: '6,990', time: 'Tiempo estimado según alcance', cta: 'Ver qué opción necesito',
+  { tag: 'Citas y pedidos', id: 'citas', name: 'Catálogos, citas y reservaciones', price: '6,990', time: 'Tiempo estimado según alcance', cta: 'Ver qué opción necesito',
     text: 'Para negocios que necesitan mostrar productos o servicios, recibir solicitudes, gestionar citas o facilitar pedidos.' },
-  { tag: 'E-commerce', name: 'Tienda en línea', price: '14,990', time: 'Tiempo estimado según alcance', cta: 'Cotizar tienda en línea',
+  { tag: 'E-commerce', id: 'tienda', name: 'Tienda en línea', price: '14,990', time: 'Tiempo estimado según alcance', cta: 'Cotizar tienda en línea',
     text: 'Para negocios que necesitan catálogo, carrito, checkout, pagos en línea y administración de pedidos.' },
-] as { hot?: boolean; tag: string; name: string; price: string; time: string; cta: string; text: string }[]
+] as { hot?: boolean; id: string; tag: string; name: string; price: string; time: string; cta: string; text: string }[]
 
 /** Para usar tus propias fotos: guarda el archivo en /public/media y escribe su ruta en `img`. */
 export const examples = [
