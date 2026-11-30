@@ -59,8 +59,10 @@ export default function Footer() {
           <A href="/aviso-de-privacidad">Aviso de privacidad</A><A href="/terminos-y-condiciones">Términos y condiciones</A>
           <p className="note">Precios en pesos mexicanos, sujetos a cambio sin previo aviso. No se garantizan ventas ni posicionamientos específicos.</p></div>
         <div className="qr"><h4>Asistente virtual</h4>
-          <img src="/qr-asistente.png" alt="Código QR para chatear con el asistente virtual de Cero+" width={190} loading="lazy" />
-          <p className="note">Escanea el código y chatea con nuestro asistente.</p></div>
+          <a href="https://clienteai.site/chat/qrzvhd8tq1o02mhq" target="_blank" rel="noopener" aria-label="Abrir el chat con el asistente virtual de Cero+">
+            <img src="/qr-asistente.png" alt="Código QR para chatear con el asistente virtual de Cero+" width={190} loading="lazy" />
+          </a>
+          <p className="note">Escanea el código o tócalo para chatear con nuestro asistente.</p></div>
       </div>
       <div className="wrap ft-bottom">
         <span>© {new Date().getFullYear()} {LEGAL_NAME}. Todos los derechos reservados.</span>
