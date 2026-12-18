@@ -50,7 +50,8 @@ export default function Footer() {
         </div>
         <div><h4>Navegación</h4>
           <A href="/#precios">Páginas web</A><A href="/#proyectos">Proyectos</A><A href="/#proceso">Cómo funciona</A>
-          <A href="/#faq">Preguntas frecuentes</A><A href="/#contacto">Contacto</A></div>
+          <A href="/#faq">Preguntas frecuentes</A><A href="/#contacto">Contacto</A>
+          <A href="/checklist">Checklist gratis</A></div>
         <div><h4>Servicios</h4>
           <A href="/#precios">Landing page</A><A href="/#precios">Sitio web empresarial</A>
           <A href="/#precios">Catálogo / citas / tienda en línea</A><A href="/#precios">Desarrollo a la medida</A>
